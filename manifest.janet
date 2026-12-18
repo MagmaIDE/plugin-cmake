@@ -9,5 +9,4 @@
    :languages ["cmake"]
    :extensions {"cmake" ["cmake"]}
    :filenames {"cmake" ["CMakeLists.txt"]}
-   :lsp {"cmake" {:single-file true}}
    :capabilities [:process-execution :editor-access]})

@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "cmake" "treesitter")
-(semantic/register-provider "cmake" "lsp")
-
 # ── Fallback highlighting ────────────────────────────────────────────────────
 # Keyword tables drive the built-in highlighter until a tree-sitter grammar
 # is installed for the language.
@@ -38,3 +36,5 @@
             (def width (option/get "cmake-indent-width"))
             (option/set-local "tab-width" width)
             (option/set-local "indent-width" width))})
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
